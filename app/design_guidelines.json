@@ -1,0 +1,80 @@
+{
+  "theme": "LIGHT",
+  "archetype": "3 (Pastel & Soft) mixed with Neo-Brutalism",
+  "reasoning": "The application is for students learning advanced english words. Gamification requires energetic, approachable visual cues. A pure pastel UI looks too childish for 'advanced' english. A pure neo-brutalist UI looks too harsh. Mixing pastel backgrounds (Butter Yellow, Soft Mint) with neo-brutalist hard black borders and sharp shadows creates an engaging, modern 'indie game' aesthetic.",
+  "colors": {
+    "background": "#FFFDE7",
+    "foreground": "#1A1A1A",
+    "card": "#FFFFFF",
+    "card_foreground": "#1A1A1A",
+    "popover": "#FFFFFF",
+    "popover_foreground": "#1A1A1A",
+    "primary": "#FF6B6B",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#4ECDC4",
+    "secondary_foreground": "#1A1A1A",
+    "muted": "#F0EFEB",
+    "muted_foreground": "#6C6C6C",
+    "accent": "#FFD3B6",
+    "accent_foreground": "#1A1A1A",
+    "destructive": "#E63946",
+    "destructive_foreground": "#FFFFFF",
+    "border": "#1A1A1A",
+    "input": "#1A1A1A",
+    "ring": "#FF6B6B"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+    "h3": "text-xl sm:text-2xl font-bold tracking-tight",
+    "body": "text-base leading-relaxed font-medium",
+    "small": "text-sm font-bold uppercase tracking-[0.2em]"
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous spacing. Elements must breathe. UI must feel tactile.",
+    "padding": "Containers with borders MUST have p-6 or p-8 to prevent text collision.",
+    "grid": "Bento grid for dashboard stats (grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6). Cards span based on importance.",
+    "border_radius": "rounded-xl for cards, rounded-full for pills/badges",
+    "alignment": "Mobile-first responsive. Left-align text content, center-align game interfaces and flashcards."
+  },
+  "components": {
+    "cards": "Neo-brutalist: bg-card border-4 border-black rounded-xl shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]. Transition on hover: -translate-y-1 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]",
+    "buttons": "Primary: bg-primary border-4 border-black rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] text-white font-bold uppercase tracking-wide hover:-translate-y-1 hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-y-1 active:shadow-none transition-all.",
+    "flashcards": "Use Framer Motion. 3D flip effect. Front: Word in massive type. Back: Definition, phonetics, audio button. Min height 300px.",
+    "progress_bars": "Thick track (bg-white border-4 border-black). Fill: bg-secondary. Rounded-full.",
+    "inputs": "Shadcn components heavily customized: border-4 border-black rounded-xl focus:ring-4 focus:ring-primary/50 text-lg py-6"
+  },
+  "motion": {
+    "hover": "Snappy, game-like transitions. transform duration-150 ease-out.",
+    "flashcard_flip": "animate={{ rotateY: flipped ? 180 : 0 }} transition={{ duration: 0.6, type: 'spring' }}",
+    "feedback": "Micro-interactions: Confetti (canvas-confetti) on correct answer. Red shake animation on wrong answer."
+  },
+  "icons_and_assets": {
+    "library": "lucide-react",
+    "usage": "Use thick stroke width (2.5 or 3) to match neo-brutalist aesthetic."
+  },
+  "testing": {
+    "data_testid": "MANDATORY on all interactive elements (buttons, inputs, game options, next buttons). Use kebab-case role-based naming (e.g., flashcard-flip-button, game-option-button, next-level-button)."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1623697899811-f2403f50685e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwxfHxub3RlYm9vayUyMHN0dWR5JTIwYWJzdHJhY3R8ZW58MHx8fHwxNzgxMzUyNzA5fDA&ixlib=rb-4.1.0&q=85",
+        "description": "White spiral notebook beside orange pen. Use for onboarding/hero section to signify study and progression.",
+        "category": "hero"
+      }
+    ],
+    "instructions_to_main_agent": [
+      "Install required fonts from Google Fonts in index.html (Outfit, Manrope).",
+      "Configure tailwind.config.js to use the Neo-brutalist color palette defined.",
+      "Install framer-motion for flashcard flips and canvas-confetti for gamification rewards.",
+      "Build all game states (quiz, spelling, matching) using clear, chunky UI to look like an indie web game.",
+      "Use Web Speech API explicitly for the pronunciation game. Include a microphone button with a pulse animation while recording.",
+      "DO NOT use generic Shadcn flat cards. Apply the exact neo-brutalist styling described in the design guidelines (border-4, shadow-[6px_6px_0px_0px_rgba(0,0,0,1)], etc) across the whole app.",
+      "Ensure all color values (primary, secondary, etc) are correctly mapped to CSS variables in index.css following the tailwind structure."
+    ]
+  }
+}
+
